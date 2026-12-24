@@ -1,12 +1,16 @@
 # When will the U.S. recycle half its plastic?
 
+[![Test](https://github.com/pesinsean/plastic-recycling-math/actions/workflows/test.yml/badge.svg)](https://github.com/pesinsean/plastic-recycling-math/actions/workflows/test.yml)
+
 A simple projection that starts from EPA's data on plastic waste and recycling, 1960 to 2018.
 
 **Answer:** at the pace of 2010 to 2018, not until the 2180s. Recycling grew 2.7% a year and plastic waste grew 1.6%, but only 8.7% was being recycled at the start. At the pace of 2015 to 2018, it never happens, because recycling was shrinking.
 
 Slowing the growth of plastic waste by one point a year helps as much as speeding up recycling by one point.
 
-**[Open the interactive page](https://claude.ai/artifact/76z1SCqgfp1xyUYXu189BF)**
+**[Open the interactive page](https://pesinsean.github.io/plastic-recycling-math/)**
+
+[![The plastic recycling page: at the pace of 2010 to 2018, half of U.S. plastic is recycled in 2181](docs/screenshot.png)](https://pesinsean.github.io/plastic-recycling-math/)
 
 ## What's here
 
@@ -23,6 +27,8 @@ Slowing the growth of plastic waste by one point a year helps as much as speedin
 node tests/plastic.test.js
 ```
 
+The tests need Node.js (CI uses version 22) and no packages.
+
 ## Assumptions and limits
 
 - 2018 is the latest year EPA has published.
@@ -38,3 +44,7 @@ node tests/plastic.test.js
 - Milbrandt and others, 2022, Quantification and evaluation of plastic waste in the United States, https://doi.org/10.1016/j.resconrec.2022.106363
 
 The question comes from a project topic Sean Pesin chose in a Duke course on energy systems modeling (ENV 716) in fall 2025. Sean and Claude rebuilt it together afterward with a new model. The course assignment isn't included.
+
+## License
+
+The code, tests and web page are under the MIT license. See [LICENSE](LICENSE). `data/plastics.csv` holds public domain EPA figures.
