@@ -29,6 +29,8 @@ node tests/plastic.test.js
 
 The tests need Node.js (CI uses version 22) and no packages.
 
+CI also checks the JavaScript with ESLint. To do the same, run `npm ci` and then `npm run lint`.
+
 ## Assumptions and limits
 
 - 2018 is the latest year EPA has published.
