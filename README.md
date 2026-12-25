@@ -12,6 +12,10 @@ Slowing the growth of plastic waste by one point a year helps as much as speedin
 
 [![The plastic recycling page: at the pace of 2010 to 2018, half of U.S. plastic is recycled in 2181](docs/screenshot.png)](https://pesinsean.github.io/plastic-recycling-math/)
 
+## Background
+
+The question comes from a project topic I chose in a Duke course on energy systems modeling (ENV 716) in fall 2025. This repo is a new model, built after the class and published in December 2026. The course assignment isn't included.
+
 ## What's here
 
 | File | What it does |
@@ -31,6 +35,18 @@ The tests need Node.js (CI uses version 22) and no packages.
 
 CI also checks the JavaScript with ESLint. To do the same, run `npm ci` and then `npm run lint`.
 
+## Method
+
+1. Work out how fast plastic waste and recycling grew over a chosen period, as steady yearly rates.
+2. Carry both rates forward from 2018.
+3. Solve for the year when recycling reaches the target share of waste.
+
+## Check against published numbers
+
+- EPA prints a 2018 plastic recycling rate of 8.7%. The data here gives the same.
+- A national lab study used a different method and got about 5% for 2019. That's a real disagreement about the starting point, and a lower start would push the date later.
+- Nobody publishes an official date for reaching half, so the projection itself can't be checked this way. The tests step it forward year by year instead, and get the same year as the formula.
+
 ## Assumptions and limits
 
 - 2018 is the latest year EPA has published.
@@ -45,7 +61,7 @@ CI also checks the JavaScript with ESLint. To do the same, run `npm ci` and then
 - EPA, U.S. National Recycling Goal, https://www.epa.gov/circulareconomy/us-national-recycling-goal
 - Milbrandt and others, 2022, Quantification and evaluation of plastic waste in the United States, https://doi.org/10.1016/j.resconrec.2022.106363
 
-The question comes from a project topic Sean Pesin chose in a Duke course on energy systems modeling (ENV 716) in fall 2025. Sean and Claude rebuilt it together afterward with a new model. The course assignment isn't included.
+Built with Claude.
 
 ## License
 
